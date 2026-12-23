@@ -179,3 +179,45 @@ de manera condescendiente.
 El soporte técnico no consiste solamente en resolver fallas: también
 requiere escuchar, comprender, comunicar con claridad, mantener la
 profesionalidad y confirmar que el usuario quedó satisfecho.
+
+# 1.3 Interacción con el cliente y documentación
+ 
+## Comunicación durante la llamada
+Ser claro y conciso evita malentendidos y mantiene alineados al técnico y al cliente.
+- Usar lenguaje simple.
+- Ser específico.
+- Escuchar activamente.
+- Mantener un ritmo constante.
+ 
+## Documentación después de la llamada
+- Resumir el problema con claridad.
+- Detallar los pasos de diagnóstico.
+- Indicar la solución o los próximos pasos.
+- Usar lenguaje profesional y neutral.
+- Cuidar la confidencialidad.
+ 
+## Buenas prácticas al documentar el troubleshooting
+1. Empezar con una descripción clara del problema.
+2. Registrar cada paso en el orden en que se hizo.
+3. Incluir los detalles relevantes (por ejemplo, códigos de error).
+4. Anotar el resultado de cada paso, haya funcionado o no.
+5. Registrar las acciones del cliente.
+6. Cerrar con la solución o los próximos pasos.
+ 
+Escribir de forma objetiva, sin opiniones, jerga ni tecnicismos innecesarios.
+ 
+## Ejemplo: pantalla azul de Diego
+- **Problema:** pantallas azules frecuentes desde una actualización (`STOP 0x0000007E`).
+- **Pasos:** arrancar en Modo Seguro (sin errores), detectar un driver gráfico instalado el día anterior y volver a la versión previa.
+- **Resultado:** 30 minutos de uso normal sin errores.
+- **Próximos pasos:** no actualizar el driver hasta que haya una versión estable y desactivar las actualizaciones automáticas de drivers.
+ 
+## Valor de la documentación
+Forma una base de conocimiento que ahorra tiempo, evita repetir trabajo, da un soporte consistente y mejora la experiencia del cliente.
+ 
+## Autoevaluación
+**¿Por qué comunicarse de forma clara y concisa?**
+Para prevenir malentendidos y que técnico y cliente estén alineados.
+ 
+**¿Cuál es una buena práctica al documentar?**
+Registrar cada paso en orden, con lenguaje claro y conciso.
