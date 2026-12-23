@@ -104,3 +104,78 @@ de datos. - Derivar tickets al técnico adecuado.
 
 La IA mejora la eficiencia, pero no elimina la necesidad del criterio y
 la experiencia del técnico.
+
+
+# 1.2 Atención al cliente en Help Desk
+
+## 1. Buen servicio al cliente
+
+-   Establecer expectativas y cumplir los plazos acordados.
+-   Informar el estado del trabajo y las demoras.
+-   Ofrecer alternativas de reparación o reemplazo cuando corresponda.
+-   Documentar los servicios realizados.
+-   Hacer seguimiento para comprobar la satisfacción del usuario.
+
+## 2. Comprender el problema
+
+-   **Preguntas abiertas:** permiten obtener información amplia. Ej.:
+    ¿Qué problema estás experimentando?
+-   **Preguntas cerradas:** confirman datos concretos. Ej.: ¿Podés
+    reproducir el error?
+-   Al terminar, resumir el problema con palabras propias y confirmar
+    que ambas partes lo entendieron.
+
+## 3. Escucha activa
+
+-   Dejar que el usuario explique sin interrumpir.
+-   Demostrar atención con expresiones breves: «Entiendo», «Sí», «Ya
+    veo».
+-   No preparar la respuesta mientras el usuario todavía habla.
+-   Resumir y reformular lo explicado para confirmar la comprensión.
+-   Hacer preguntas aclaratorias sin repetir preguntas ya respondidas.
+-   Registrar la información relevante en el ticket.
+
+## 4. Control de llamadas
+
+-   Usar lenguaje claro y evitar tecnicismos innecesarios.
+-   Escuchar, preguntar y demostrar comprensión.
+-   Mantener un trato cordial y profesional.
+-   Conservar la calma ante la frustración; no tomar los comentarios
+    como algo personal ni responder con críticas.
+-   Al poner en espera o transferir una llamada, hacerlo correctamente y
+    sin perder la comunicación.
+
+## 5. Cómo tratar distintos tipos de usuarios
+
+**Usuario hablador** - Dejarlo explicar brevemente y recopilar
+información. - Intervenir con educación para volver al problema. - Usar
+preguntas cerradas para enfocar la conversación. - Evitar preguntas
+sociales que desvíen el tema.
+
+**Usuario grosero** - Escuchar con atención para evitar que repita
+información. - Seguir un procedimiento ordenado para diagnosticar y
+resolver. - Mantener el respeto, aunque el usuario sea descortés. -
+Disculparse por la espera o los inconvenientes y reafirmar la intención
+de ayudar. - Si tiene un técnico preferido, consultar su disponibilidad
+y registrar si acepta esperar.
+
+**Usuario con conocimientos técnicos** - Respetar su tiempo y explicar
+el enfoque general del diagnóstico. - Evitar pasos demasiado básicos u
+obvios. - No imponer un procedimiento paso a paso si no es necesario. -
+Si corresponde, coordinar la intervención de un técnico de nivel 2.
+
+**Usuario enojado** - Dejar que explique sin interrumpir. - Mostrar
+empatía y disculparse por las molestias o la espera. - En lo posible,
+evitar ponerlo en espera o transferirlo. - No discutir quién causó el
+problema: orientar la conversación hacia la solución.
+
+**Usuario sin experiencia técnica** - Darle tiempo para explicar y
+recopilar información. - Reorientar la conversación con educación cuando
+sea necesario. - Usar palabras simples, sin jerga técnica. - No tratarlo
+de manera condescendiente.
+
+## Idea clave
+
+El soporte técnico no consiste solamente en resolver fallas: también
+requiere escuchar, comprender, comunicar con claridad, mantener la
+profesionalidad y confirmar que el usuario quedó satisfecho.
