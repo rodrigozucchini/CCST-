@@ -44,3 +44,64 @@ Sos soporte IT en una escuela. La notebook de una profesora no se conecta al Wi-
 | ¿Por qué probar a fondo después? | Confirma la solución y que no haya problemas nuevos |
 | ¿Por qué es importante la persistencia? | Hay problemas complejos; evita rendirse antes de resolverlos |
 | ¿Cómo ahorra tiempo documentar? | Sirve de referencia para casos similares y para otros técnicos |
+
+# 2.2 Soporte por Acceso Remoto
+
+## Qué es y para qué sirve
+El software de acceso remoto permite al soporte IT **conectarse por internet** al equipo del usuario (computadora, tablet), controlarlo, diagnosticar y hacer tareas como si estuviera presente. Resuelve problemas rápido y sin viajar (ej.: un usuario a cientos de km que no puede abrir un archivo crítico).
+
+## Funciones principales
+| Función | Para qué |
+|---------|----------|
+| Compartir pantalla | Ver la pantalla del usuario en tiempo real |
+| Transferencia de archivos | Mover archivos entre equipos |
+| Chat | Comunicarse mientras se resuelve |
+| Seguridad | Cifrado y permisos de usuario para conexiones seguras |
+
+## Etapas de una sesión
+El objetivo es que sea segura, eficiente y con comunicación clara.
+1. Instalación y configuración
+2. Establecer la conexión
+3. Realizar la tarea
+4. Cerrar la sesión
+
+## Preparación previa
+**1. Entender el problema** (definirlo y juntar detalles):
+- "¿Qué problema tiene?"
+- "¿Cuándo empezó?"
+- "¿Instaló hardware o software recientemente?"
+- "¿Qué pasos ya probó?"
+
+**2. Verificar compatibilidad** del software con tu equipo y el del usuario.
+
+**3. Explicar qué va a pasar:**
+- "Va a ver que muevo el mouse y escribo."
+- "Quizás reinicie la computadora, pero le aviso antes."
+- "Voy a ir contando lo que hago."
+- "Pregunte cuando quiera."
+
+## Herramientas
+- Microsoft Remote Desktop
+- Windows Remote Assistance
+- Cisco Webex: pantalla y archivos compartidos, chat y cifrado de todo el tráfico
+- Remote Desktop (macOS)
+- TeamViewer
+- VNC
+- pcAnywhere: figura en los temas del examen CCST, pero Symantec anunció su fin de vida en 2014
+
+### VNC (Virtual Network Computing)
+- Era de código abierto. Sus desarrolladores originales formaron **RealVNC** y reclamaron el nombre VNC y su protocolo, **RFB (Remote Frame Buffer)**.
+- Comparte escritorio y controla la pantalla de otro equipo.
+- Multiplataforma, con versiones gratuitas. RealVNC Viewer tiene una prueba de 14 días con acceso a 3 equipos.
+- Útil para usuarios que saben configurar redes.
+- Para aprender: buscar "How to use VNC Viewer". Código original en GitHub (`vnc-4_1_3-winsrc` o `vnc-4_1_3-unixsrc`), ya sin mantenimiento.
+
+## Práctica propuesta
+Elegir una herramienta, investigar instalación, funciones, usos y requisitos, y opcionalmente probar una sesión con otro equipo.
+
+| Reflexión | Respuesta modelo |
+|-----------|------------------|
+| ¿Qué dificultades tuviste y cómo las resolviste? | El firewall bloqueaba la conexión; consulté la guía de la herramienta y ajusté los permisos |
+| ¿Para qué caso la recomendarías y por qué? | Webex para soporte colaborativo o capacitación: videollamada y pantalla compartida para guiar en tiempo real |
+| ¿Qué consideraciones de seguridad tiene? | VNC requiere contraseñas fuertes y cifrado, que hubo que activar manualmente |
+| ¿Qué le aconsejarías a un principiante? | Empezar con TeamViewer (fácil, con muchos tutoriales) y probar en un entorno controlado antes de usarlo en tareas críticas |
